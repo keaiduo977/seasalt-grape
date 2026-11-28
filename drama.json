@@ -1,6 +1,6 @@
 {
   "source": "豆瓣",
-  "updated": "2026-11-28 17:53",
+  "updated": "2026-11-28 23:12",
   "items": [
     {
       "title": "可能的爱",
@@ -12,11 +12,20 @@
       "source": "豆瓣"
     },
     {
-      "title": "黑球",
+      "title": "峡湾",
       "type": "电影",
       "category": "电影",
-      "rating": 8.7,
-      "url": "https://movie.douban.com/subject/37215318/",
+      "rating": 8.0,
+      "url": "https://movie.douban.com/subject/37168181/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "你是电影",
+      "type": "电影",
+      "category": "电影",
+      "rating": 6.3,
+      "url": "https://movie.douban.com/subject/37937477/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -33,35 +42,17 @@
       "title": "灵魂摆渡·公主梦",
       "type": "电影",
       "category": "电影",
-      "rating": 7.0,
+      "rating": 6.9,
       "url": "https://movie.douban.com/subject/38535156/",
       "summary": "",
       "source": "豆瓣"
     },
     {
-      "title": "灵魂摆渡·天女之梦",
+      "title": "黑球",
       "type": "电影",
       "category": "电影",
-      "rating": 7.2,
-      "url": "https://movie.douban.com/subject/38535157/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "峡湾",
-      "type": "电影",
-      "category": "电影",
-      "rating": 8.0,
-      "url": "https://movie.douban.com/subject/37168181/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "另一个妈妈",
-      "type": "电影",
-      "category": "电影",
-      "rating": 5.8,
-      "url": "https://movie.douban.com/subject/37317907/",
+      "rating": 8.7,
+      "url": "https://movie.douban.com/subject/37215318/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -75,6 +66,15 @@
       "source": "豆瓣"
     },
     {
+      "title": "另一个妈妈",
+      "type": "电影",
+      "category": "电影",
+      "rating": 5.8,
+      "url": "https://movie.douban.com/subject/37317907/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "突如其来",
       "type": "电影",
       "category": "电影",
@@ -84,38 +84,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "八仙！",
-      "type": "电影",
-      "category": "电影",
-      "rating": 8.2,
-      "url": "https://movie.douban.com/subject/36882191/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "野兽之心",
+      "title": "蚊子杯：最后一役",
       "type": "电影",
       "category": "电影",
       "rating": 7.3,
-      "url": "https://movie.douban.com/subject/36828393/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "逃出布迪秀",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.3,
-      "url": "https://movie.douban.com/subject/37446297/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "黄金时段",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.2,
-      "url": "https://movie.douban.com/subject/37087760/",
+      "url": "https://movie.douban.com/subject/37305697/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -129,11 +102,38 @@
       "source": "豆瓣"
     },
     {
-      "title": "空枪",
+      "title": "编个丈夫",
       "type": "电影",
       "category": "电影",
-      "rating": 7.1,
-      "url": "https://movie.douban.com/subject/37508847/",
+      "rating": 7.4,
+      "url": "https://movie.douban.com/subject/36618556/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "八仙！",
+      "type": "电影",
+      "category": "电影",
+      "rating": 8.2,
+      "url": "https://movie.douban.com/subject/36882191/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "逃出布迪秀",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.3,
+      "url": "https://movie.douban.com/subject/37446297/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "野兽之心",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.3,
+      "url": "https://movie.douban.com/subject/36828393/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -156,10 +156,19 @@
       "source": "豆瓣"
     },
     {
+      "title": "一昭成名",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.5,
+      "url": "https://movie.douban.com/subject/39029178/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "银翼杀手2099",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 6.4,
+      "rating": 6.5,
       "url": "https://movie.douban.com/subject/35674172/",
       "summary": "",
       "source": "豆瓣"
@@ -174,15 +183,6 @@
       "source": "豆瓣"
     },
     {
-      "title": "凡人修仙传 年番4",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 7.7,
-      "url": "https://movie.douban.com/subject/37457082/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "后会友期",
       "type": "电视剧",
       "category": "热播剧",
@@ -192,11 +192,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "伟大的长征",
+      "title": "凡人修仙传 年番4",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 8.8,
-      "url": "https://movie.douban.com/subject/36155236/",
+      "rating": 7.7,
+      "url": "https://movie.douban.com/subject/37457082/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -210,15 +210,6 @@
       "source": "豆瓣"
     },
     {
-      "title": "小城良方",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.1,
-      "url": "https://movie.douban.com/subject/36675942/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "不为人知的故事",
       "type": "电视剧",
       "category": "热播剧",
@@ -228,11 +219,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "十万狂花入梦来",
+      "title": "小城良方",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 0,
-      "url": "https://movie.douban.com/subject/36977822/",
+      "rating": 8.1,
+      "url": "https://movie.douban.com/subject/36675942/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -242,6 +233,24 @@
       "category": "热播剧",
       "rating": 7.5,
       "url": "https://movie.douban.com/subject/30145677/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "伟大的长征",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.8,
+      "url": "https://movie.douban.com/subject/36155236/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "无声的回响",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/36618936/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -260,15 +269,6 @@
       "category": "热播剧",
       "rating": 0,
       "url": "https://movie.douban.com/subject/38356260/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "无声的回响",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 0,
-      "url": "https://movie.douban.com/subject/36618936/",
       "summary": "",
       "source": "豆瓣"
     },
