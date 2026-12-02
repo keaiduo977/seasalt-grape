@@ -1,6 +1,6 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-01 08:15",
+  "updated": "2026-12-02 07:27",
   "items": [
     {
       "title": "可能的爱",
@@ -75,15 +75,6 @@
       "source": "豆瓣"
     },
     {
-      "title": "懦夫",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.5,
-      "url": "https://movie.douban.com/subject/37148241/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "编个丈夫",
       "type": "电影",
       "category": "电影",
@@ -102,11 +93,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "另一个妈妈",
+      "title": "懦夫",
       "type": "电影",
       "category": "电影",
-      "rating": 5.8,
-      "url": "https://movie.douban.com/subject/37317907/",
+      "rating": 7.5,
+      "url": "https://movie.douban.com/subject/37148241/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -116,6 +107,15 @@
       "category": "电影",
       "rating": 7.7,
       "url": "https://movie.douban.com/subject/37342630/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "另一个妈妈",
+      "type": "电影",
+      "category": "电影",
+      "rating": 5.8,
+      "url": "https://movie.douban.com/subject/37317907/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -156,6 +156,15 @@
       "source": "豆瓣"
     },
     {
+      "title": "满院亲戚全是上古大妖",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 7.9,
+      "url": "https://movie.douban.com/subject/38623432/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "一昭成名",
       "type": "电视剧",
       "category": "热播剧",
@@ -170,15 +179,6 @@
       "category": "热播剧",
       "rating": 7.5,
       "url": "https://movie.douban.com/subject/37813694/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "银翼杀手2099",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 6.5,
-      "url": "https://movie.douban.com/subject/35674172/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -201,11 +201,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "凡人修仙传 年番4",
+      "title": "古乐风华录",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 7.7,
-      "url": "https://movie.douban.com/subject/37457082/",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/35235327/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -219,15 +219,6 @@
       "source": "豆瓣"
     },
     {
-      "title": "古乐风华录",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 0,
-      "url": "https://movie.douban.com/subject/35235327/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "小城良方",
       "type": "电视剧",
       "category": "热播剧",
@@ -237,20 +228,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "伟大的长征",
+      "title": "凡人修仙传 年番4",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 8.8,
-      "url": "https://movie.douban.com/subject/36155236/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "青春共体",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 7.5,
-      "url": "https://movie.douban.com/subject/30145677/",
+      "rating": 7.7,
+      "url": "https://movie.douban.com/subject/37457082/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -264,11 +246,29 @@
       "source": "豆瓣"
     },
     {
+      "title": "伟大的长征",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.8,
+      "url": "https://movie.douban.com/subject/36155236/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "现在就出发 第四季",
       "type": "电视剧",
       "category": "热播剧",
       "rating": 8.0,
       "url": "https://movie.douban.com/subject/37816990/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "宝珠",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/38356260/",
       "summary": "",
       "source": "豆瓣"
     },
