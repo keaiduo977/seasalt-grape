@@ -1,6 +1,6 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-03 12:13",
+  "updated": "2026-12-04 09:27",
   "items": [
     {
       "title": "可能的爱",
@@ -39,11 +39,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "黑球",
+      "title": "灵魂摆渡·公主梦",
       "type": "电影",
       "category": "电影",
-      "rating": 8.7,
-      "url": "https://movie.douban.com/subject/37215318/",
+      "rating": 6.9,
+      "url": "https://movie.douban.com/subject/38535156/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -62,6 +62,15 @@
       "category": "电影",
       "rating": 7.3,
       "url": "https://movie.douban.com/subject/37305697/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "黑球",
+      "type": "电影",
+      "category": "电影",
+      "rating": 8.7,
+      "url": "https://movie.douban.com/subject/37215318/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -111,24 +120,6 @@
       "source": "豆瓣"
     },
     {
-      "title": "逃出布迪秀",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.3,
-      "url": "https://movie.douban.com/subject/37446297/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "八仙！",
-      "type": "电影",
-      "category": "电影",
-      "rating": 8.2,
-      "url": "https://movie.douban.com/subject/36882191/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "名侦探柯南：高速公路的堕天使",
       "type": "电影",
       "category": "电影",
@@ -138,92 +129,236 @@
       "source": "豆瓣"
     },
     {
-      "title": "金的音像店",
-      "type": "纪录片",
-      "category": "纪录片",
-      "rating": 8.5,
-      "url": "https://movie.douban.com/subject/36181567/",
+      "title": "逃出布迪秀",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.3,
+      "url": "https://movie.douban.com/subject/37446297/",
       "summary": "",
       "source": "豆瓣"
     },
     {
-      "title": "坂本龙一：杰作",
-      "type": "纪录片",
-      "category": "纪录片",
-      "rating": 9.4,
-      "url": "https://movie.douban.com/subject/36491177/",
+      "title": "两京十五日",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 6.6,
+      "url": "https://movie.douban.com/subject/35235320/",
       "summary": "",
       "source": "豆瓣"
     },
     {
-      "title": "Burning Sun：揭露韩流明星聊天室里的秘密",
-      "type": "纪录片",
-      "category": "纪录片",
-      "rating": 8.6,
-      "url": "https://movie.douban.com/subject/36897587/",
+      "title": "我的有罪之人",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.4,
+      "url": "https://movie.douban.com/subject/37806882/",
       "summary": "",
       "source": "豆瓣"
     },
     {
-      "title": "克拉克森的农场 第三季",
-      "type": "纪录片",
-      "category": "纪录片",
-      "rating": 9.6,
-      "url": "https://movie.douban.com/subject/36181862/",
+      "title": "满院亲戚全是上古大妖",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 7.9,
+      "url": "https://movie.douban.com/subject/38623432/",
       "summary": "",
       "source": "豆瓣"
     },
     {
-      "title": "我的阿勒泰",
-      "type": "纪录片",
-      "category": "纪录片",
-      "rating": 8.9,
-      "url": "https://movie.douban.com/subject/36245596/",
+      "title": "一昭成名",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.4,
+      "url": "https://movie.douban.com/subject/39029178/",
       "summary": "",
       "source": "豆瓣"
     },
     {
-      "title": "再会长江",
-      "type": "纪录片",
-      "category": "纪录片",
-      "rating": 8.5,
-      "url": "https://movie.douban.com/subject/36619921/",
+      "title": "愚者之夜",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 7.5,
+      "url": "https://movie.douban.com/subject/37813694/",
       "summary": "",
       "source": "豆瓣"
     },
     {
-      "title": "我只活一次",
-      "type": "纪录片",
-      "category": "纪录片",
-      "rating": 8.5,
-      "url": "https://movie.douban.com/subject/36773543/",
+      "title": "今天是太阳雨",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 7.9,
+      "url": "https://movie.douban.com/subject/36689621/",
       "summary": "",
       "source": "豆瓣"
     },
     {
-      "title": "不止考古·我与三星堆",
-      "type": "纪录片",
-      "category": "纪录片",
-      "rating": 8.9,
-      "url": "https://movie.douban.com/subject/36109006/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "何以中国",
-      "type": "纪录片",
-      "category": "纪录片",
-      "rating": 9.0,
-      "url": "https://movie.douban.com/subject/35441874/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "解释鸿沟",
-      "type": "纪录片",
-      "category": "纪录片",
+      "title": "后会友期",
+      "type": "电视剧",
+      "category": "热播剧",
       "rating": 8.7,
-      "url": "https://movie.douban.com/subject/36876018/",
+      "url": "https://movie.douban.com/subject/37100984/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "古乐风华录",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/35235327/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "不为人知的故事",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/27296651/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "小城良方",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.1,
+      "url": "https://movie.douban.com/subject/36675942/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "百日谎言",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.0,
+      "url": "https://movie.douban.com/subject/37069670/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "凡人修仙传 年番4",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 7.7,
+      "url": "https://movie.douban.com/subject/37457082/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "青春共体 第一季",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 7.5,
+      "url": "https://movie.douban.com/subject/30145677/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "伟大的长征",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.8,
+      "url": "https://movie.douban.com/subject/36155236/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "现在就出发 第四季",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.0,
+      "url": "https://movie.douban.com/subject/37816990/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "现在就出发 第二季",
+      "type": "综艺",
+      "category": "综艺",
+      "rating": 8.8,
+      "url": "https://movie.douban.com/subject/36540851/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "花儿与少年·丝路季",
+      "type": "综艺",
+      "category": "综艺",
+      "rating": 9.3,
+      "url": "https://movie.douban.com/subject/36247293/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "粉雄救兵 第九季",
+      "type": "综艺",
+      "category": "综艺",
+      "rating": 8.1,
+      "url": "https://movie.douban.com/subject/36642339/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "喜剧之王单口季",
+      "type": "综艺",
+      "category": "综艺",
+      "rating": 8.3,
+      "url": "https://movie.douban.com/subject/36868615/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "再见爱人 第四季",
+      "type": "综艺",
+      "category": "综艺",
+      "rating": 6.5,
+      "url": "https://movie.douban.com/subject/36642447/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "明星大侦探 第五季",
+      "type": "综艺",
+      "category": "综艺",
+      "rating": 8.3,
+      "url": "https://movie.douban.com/subject/30446494/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "喜人奇妙夜",
+      "type": "综艺",
+      "category": "综艺",
+      "rating": 7.6,
+      "url": "https://movie.douban.com/subject/36540857/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "思想验证区域：The Community",
+      "type": "综艺",
+      "category": "综艺",
+      "rating": 9.4,
+      "url": "https://movie.douban.com/subject/36722428/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "明星大侦探 第一季",
+      "type": "综艺",
+      "category": "综艺",
+      "rating": 9.4,
+      "url": "https://movie.douban.com/subject/26737158/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "黑白厨师：料理阶级战争 第一季",
+      "type": "综艺",
+      "category": "综艺",
+      "rating": 8.7,
+      "url": "https://movie.douban.com/subject/36598424/",
       "summary": "",
       "source": "豆瓣"
     }
