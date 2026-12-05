@@ -1,6 +1,6 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-05 10:01",
+  "updated": "2026-12-05 23:41",
   "items": [
     {
       "title": "可能的爱",
@@ -21,29 +21,29 @@
       "source": "豆瓣"
     },
     {
-      "title": "克里夫·布斯的惊险再冒险",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.7,
-      "url": "https://movie.douban.com/subject/37296243/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "心犬相随",
+      "title": "克拉拉与太阳",
       "type": "电影",
       "category": "电影",
       "rating": 6.5,
-      "url": "https://movie.douban.com/subject/37354866/",
+      "url": "https://movie.douban.com/subject/36392039/",
       "summary": "",
       "source": "豆瓣"
     },
     {
-      "title": "误杀瞒天记3",
+      "title": "萨娜",
       "type": "电影",
       "category": "电影",
-      "rating": 7.1,
-      "url": "https://movie.douban.com/subject/36415264/",
+      "rating": 6.6,
+      "url": "https://movie.douban.com/subject/36338749/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "人人都爱比尔·埃文斯",
+      "type": "电影",
+      "category": "电影",
+      "rating": 6.2,
+      "url": "https://movie.douban.com/subject/37105480/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -53,6 +53,15 @@
       "category": "电影",
       "rating": 7.3,
       "url": "https://movie.douban.com/subject/37305697/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "编个丈夫",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.4,
+      "url": "https://movie.douban.com/subject/36618556/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -75,19 +84,10 @@
       "source": "豆瓣"
     },
     {
-      "title": "编个丈夫",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.4,
-      "url": "https://movie.douban.com/subject/36618556/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "社交清算",
       "type": "电影",
       "category": "电影",
-      "rating": 6.5,
+      "rating": 6.4,
       "url": "https://movie.douban.com/subject/36871702/",
       "summary": "",
       "source": "豆瓣"
@@ -102,11 +102,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "懦夫",
+      "title": "故土",
       "type": "电影",
       "category": "电影",
-      "rating": 7.5,
-      "url": "https://movie.douban.com/subject/37148241/",
+      "rating": 7.6,
+      "url": "https://movie.douban.com/subject/37487816/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -120,20 +120,20 @@
       "source": "豆瓣"
     },
     {
-      "title": "另一个妈妈",
+      "title": "懦夫",
       "type": "电影",
       "category": "电影",
-      "rating": 5.8,
-      "url": "https://movie.douban.com/subject/37317907/",
+      "rating": 7.5,
+      "url": "https://movie.douban.com/subject/37148241/",
       "summary": "",
       "source": "豆瓣"
     },
     {
-      "title": "名侦探柯南：高速公路的堕天使",
+      "title": "克里夫·布斯的惊险再冒险",
       "type": "电影",
       "category": "电影",
-      "rating": 5.1,
-      "url": "https://movie.douban.com/subject/37332150/",
+      "rating": 7.7,
+      "url": "https://movie.douban.com/subject/37296243/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -303,7 +303,7 @@
       "title": "喜剧之王单口季",
       "type": "综艺",
       "category": "综艺",
-      "rating": 8.3,
+      "rating": 8.2,
       "url": "https://movie.douban.com/subject/36868615/",
       "summary": "",
       "source": "豆瓣"
