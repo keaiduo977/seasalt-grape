@@ -1,6 +1,6 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-04 18:36",
+  "updated": "2026-12-05 10:01",
   "items": [
     {
       "title": "可能的爱",
@@ -21,38 +21,29 @@
       "source": "豆瓣"
     },
     {
-      "title": "你是电影",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.3,
-      "url": "https://movie.douban.com/subject/37937477/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "DB",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.2,
-      "url": "https://movie.douban.com/subject/37018308/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "灵魂摆渡·公主梦",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.9,
-      "url": "https://movie.douban.com/subject/38535156/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "童话继姐妹",
+      "title": "克里夫·布斯的惊险再冒险",
       "type": "电影",
       "category": "电影",
       "rating": 7.7,
-      "url": "https://movie.douban.com/subject/37383586/",
+      "url": "https://movie.douban.com/subject/37296243/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "心犬相随",
+      "type": "电影",
+      "category": "电影",
+      "rating": 6.5,
+      "url": "https://movie.douban.com/subject/37354866/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "误杀瞒天记3",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.1,
+      "url": "https://movie.douban.com/subject/36415264/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -62,6 +53,15 @@
       "category": "电影",
       "rating": 7.3,
       "url": "https://movie.douban.com/subject/37305697/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "童话继姐妹",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.7,
+      "url": "https://movie.douban.com/subject/37383586/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -80,6 +80,15 @@
       "category": "电影",
       "rating": 7.4,
       "url": "https://movie.douban.com/subject/36618556/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "社交清算",
+      "type": "电影",
+      "category": "电影",
+      "rating": 6.5,
+      "url": "https://movie.douban.com/subject/36871702/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -125,15 +134,6 @@
       "category": "电影",
       "rating": 5.1,
       "url": "https://movie.douban.com/subject/37332150/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "逃出布迪秀",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.3,
-      "url": "https://movie.douban.com/subject/37446297/",
       "summary": "",
       "source": "豆瓣"
     },
