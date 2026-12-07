@@ -1,22 +1,22 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-06 18:26",
+  "updated": "2026-12-07 10:51",
   "items": [
-    {
-      "title": "可能的爱",
-      "type": "电影",
-      "category": "电影",
-      "rating": 8.6,
-      "url": "https://movie.douban.com/subject/36847425/",
-      "summary": "",
-      "source": "豆瓣"
-    },
     {
       "title": "峡湾",
       "type": "电影",
       "category": "电影",
       "rating": 8.0,
       "url": "https://movie.douban.com/subject/37168181/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "可能的爱",
+      "type": "电影",
+      "category": "电影",
+      "rating": 8.6,
+      "url": "https://movie.douban.com/subject/36847425/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -48,20 +48,20 @@
       "source": "豆瓣"
     },
     {
-      "title": "蚊子杯：最后一役",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.3,
-      "url": "https://movie.douban.com/subject/37305697/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "编个丈夫",
       "type": "电影",
       "category": "电影",
       "rating": 7.4,
       "url": "https://movie.douban.com/subject/36618556/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "蚊子杯：最后一役",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.3,
+      "url": "https://movie.douban.com/subject/37305697/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -93,20 +93,20 @@
       "source": "豆瓣"
     },
     {
-      "title": "欢迎来龙餐馆",
-      "type": "电影",
-      "category": "电影",
-      "rating": 8.7,
-      "url": "https://movie.douban.com/subject/35811064/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "故土",
       "type": "电影",
       "category": "电影",
       "rating": 7.6,
       "url": "https://movie.douban.com/subject/37487816/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "欢迎来龙餐馆",
+      "type": "电影",
+      "category": "电影",
+      "rating": 8.7,
+      "url": "https://movie.douban.com/subject/35811064/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -120,20 +120,20 @@
       "source": "豆瓣"
     },
     {
+      "title": "去你的岛",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.5,
+      "url": "https://movie.douban.com/subject/35275131/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "懦夫",
       "type": "电影",
       "category": "电影",
       "rating": 7.6,
       "url": "https://movie.douban.com/subject/37148241/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "克里夫·布斯的惊险再冒险",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.7,
-      "url": "https://movie.douban.com/subject/37296243/",
       "summary": "",
       "source": "豆瓣"
     },
