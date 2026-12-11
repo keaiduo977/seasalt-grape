@@ -1,6 +1,6 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-10 07:16",
+  "updated": "2026-12-11 02:59",
   "items": [
     {
       "title": "泥面人",
@@ -84,15 +84,6 @@
       "source": "豆瓣"
     },
     {
-      "title": "黑球",
-      "type": "电影",
-      "category": "电影",
-      "rating": 8.7,
-      "url": "https://movie.douban.com/subject/37215318/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "故土",
       "type": "电影",
       "category": "电影",
@@ -102,11 +93,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "社交清算",
+      "title": "黑球",
       "type": "电影",
       "category": "电影",
-      "rating": 6.4,
-      "url": "https://movie.douban.com/subject/36871702/",
+      "rating": 8.7,
+      "url": "https://movie.douban.com/subject/37215318/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -116,6 +107,15 @@
       "category": "电影",
       "rating": 8.7,
       "url": "https://movie.douban.com/subject/35811064/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "社交清算",
+      "type": "电影",
+      "category": "电影",
+      "rating": 6.4,
+      "url": "https://movie.douban.com/subject/36871702/",
       "summary": "",
       "source": "豆瓣"
     },
