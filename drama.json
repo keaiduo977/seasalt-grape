@@ -1,366 +1,102 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-12 02:59",
+  "updated": "2026-12-13 01:44",
   "items": [
     {
-      "title": "泥面人",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.6,
-      "url": "https://movie.douban.com/subject/37154591/",
-      "summary": "",
-      "source": "豆瓣"
+      "title": "我的阿勒泰",
+      "type": "电视剧",
+      "category": "国产剧",
+      "rating": 8.8,
+      "url": "https://movie.douban.com/",
+      "summary": "改编自李娟散文集，讲述女孩李文秀在新疆阿勒泰与母亲相依生活，在广袤自然中重新认识自我与亲情的治愈故事。"
     },
     {
-      "title": "峡湾",
-      "type": "电影",
-      "category": "电影",
-      "rating": 8.0,
-      "url": "https://movie.douban.com/subject/37168181/",
-      "summary": "",
-      "source": "豆瓣"
+      "title": "庆余年第二季",
+      "type": "电视剧",
+      "category": "国产剧",
+      "rating": 7.2,
+      "url": "https://movie.douban.com/",
+      "summary": "范闲重返京都，在朝堂与江湖间周旋，权谋与幽默交织的架空历史传奇续作。"
     },
     {
-      "title": "金哲",
-      "type": "电影",
-      "category": "电影",
-      "rating": 8.1,
-      "url": "https://movie.douban.com/subject/39031675/",
-      "summary": "",
-      "source": "豆瓣"
+      "title": "玫瑰的故事",
+      "type": "电视剧",
+      "category": "国产剧",
+      "rating": 7.4,
+      "url": "https://movie.douban.com/",
+      "summary": "改编自亦舒同名小说，讲述女孩黄玫瑰从青涩到成熟的情感成长史，探讨女性在爱情与自我间的抉择。"
     },
     {
-      "title": "海豹小子",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.7,
-      "url": "https://movie.douban.com/subject/36877090/",
-      "summary": "",
-      "source": "豆瓣"
+      "title": "繁花",
+      "type": "电视剧",
+      "category": "国产剧",
+      "rating": 8.4,
+      "url": "https://movie.douban.com/",
+      "summary": "王家卫执导，胡歌主演，讲述90年代上海黄河路上商界浮沉与时代记忆，镜头美学极致。"
     },
     {
-      "title": "神之乐团",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.1,
-      "url": "https://movie.douban.com/subject/36790546/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "疯了！我女友是女性主义者",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.8,
-      "url": "https://movie.douban.com/subject/37824195/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "可能的爱",
-      "type": "电影",
-      "category": "电影",
+      "title": " stranger things 怪奇物语",
+      "type": "电视剧",
+      "category": "美剧",
       "rating": 8.6,
-      "url": "https://movie.douban.com/subject/36847425/",
-      "summary": "",
-      "source": "豆瓣"
+      "url": "https://movie.douban.com/",
+      "summary": "一群孩子在小镇霍金斯遭遇超自然力量与平行世界，友情与勇气对抗未知的经典科幻惊悚美剧。"
     },
     {
-      "title": "编个丈夫",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.4,
-      "url": "https://movie.douban.com/subject/36618556/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "蚊子杯：最后一役",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.3,
-      "url": "https://movie.douban.com/subject/37305697/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "童话继姐妹",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.7,
-      "url": "https://movie.douban.com/subject/37383586/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "故土",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.6,
-      "url": "https://movie.douban.com/subject/37487816/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "黑球",
-      "type": "电影",
-      "category": "电影",
-      "rating": 8.7,
-      "url": "https://movie.douban.com/subject/37215318/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "去你的岛",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.5,
-      "url": "https://movie.douban.com/subject/35275131/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "欢迎来龙餐馆",
-      "type": "电影",
-      "category": "电影",
-      "rating": 8.7,
-      "url": "https://movie.douban.com/subject/35811064/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "社交清算",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.4,
-      "url": "https://movie.douban.com/subject/36871702/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "两京十五日",
+      "title": "甄嬛传",
       "type": "电视剧",
-      "category": "热播剧",
-      "rating": 6.5,
-      "url": "https://movie.douban.com/subject/35235320/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "我的有罪之人",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.4,
-      "url": "https://movie.douban.com/subject/37806882/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "满院亲戚全是上古大妖",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 7.9,
-      "url": "https://movie.douban.com/subject/38623432/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "一昭成名",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.4,
-      "url": "https://movie.douban.com/subject/39029178/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "愚者之夜",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 7.4,
-      "url": "https://movie.douban.com/subject/37813694/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "今天是太阳雨",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 7.9,
-      "url": "https://movie.douban.com/subject/36689621/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "后会友期",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.7,
-      "url": "https://movie.douban.com/subject/37100984/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "古乐风华录",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 0,
-      "url": "https://movie.douban.com/subject/35235327/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "不为人知的故事",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 6.7,
-      "url": "https://movie.douban.com/subject/27296651/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "小城良方",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.1,
-      "url": "https://movie.douban.com/subject/36675942/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "百日谎言",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.0,
-      "url": "https://movie.douban.com/subject/37069670/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "凡人修仙传 年番4",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 7.7,
-      "url": "https://movie.douban.com/subject/37457082/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "青春共体 第一季",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 7.5,
-      "url": "https://movie.douban.com/subject/30145677/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "伟大的长征",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.8,
-      "url": "https://movie.douban.com/subject/36155236/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "现在就出发 第四季",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.0,
-      "url": "https://movie.douban.com/subject/37816990/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "现在就出发 第二季",
-      "type": "综艺",
-      "category": "综艺",
-      "rating": 8.8,
-      "url": "https://movie.douban.com/subject/36540851/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "花儿与少年·丝路季",
-      "type": "综艺",
-      "category": "综艺",
-      "rating": 9.3,
-      "url": "https://movie.douban.com/subject/36247293/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "粉雄救兵 第九季",
-      "type": "综艺",
-      "category": "综艺",
-      "rating": 8.1,
-      "url": "https://movie.douban.com/subject/36642339/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "喜剧之王单口季",
-      "type": "综艺",
-      "category": "综艺",
-      "rating": 8.2,
-      "url": "https://movie.douban.com/subject/36868615/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "再见爱人 第四季",
-      "type": "综艺",
-      "category": "综艺",
-      "rating": 6.5,
-      "url": "https://movie.douban.com/subject/36642447/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "明星大侦探 第五季",
-      "type": "综艺",
-      "category": "综艺",
-      "rating": 8.3,
-      "url": "https://movie.douban.com/subject/30446494/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "喜人奇妙夜",
-      "type": "综艺",
-      "category": "综艺",
-      "rating": 7.6,
-      "url": "https://movie.douban.com/subject/36540857/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "思想验证区域：The Community",
-      "type": "综艺",
-      "category": "综艺",
+      "category": "国产剧",
       "rating": 9.4,
-      "url": "https://movie.douban.com/subject/36722428/",
-      "summary": "",
-      "source": "豆瓣"
+      "url": "https://movie.douban.com/",
+      "summary": "孙俪主演清宫大剧，少女甄嬛入宫从天真到权倾后宫的跌宕人生，台词与表演封神。"
     },
     {
-      "title": "明星大侦探 第一季",
-      "type": "综艺",
-      "category": "综艺",
-      "rating": 9.4,
-      "url": "https://movie.douban.com/subject/26737158/",
-      "summary": "",
-      "source": "豆瓣"
+      "title": "年会不能停",
+      "type": "电影",
+      "category": "电影",
+      "rating": 8.1,
+      "url": "https://movie.douban.com/",
+      "summary": "大厂裁员背景下的黑色幽默喜剧，打工人嘴替式槽点密集，笑中带泪。"
     },
     {
-      "title": "黑白厨师：料理阶级战争 第一季",
+      "title": "宇宙探索编辑部",
+      "type": "电影",
+      "category": "电影",
+      "rating": 8.4,
+      "url": "https://movie.douban.com/",
+      "summary": "伪纪录片风格科幻喜剧，落魄科幻杂志主编踏上寻找外星文明的荒诞旅途，浪漫又荒诞。"
+    },
+    {
+      "title": "声生不息",
       "type": "综艺",
       "category": "综艺",
-      "rating": 8.7,
-      "url": "https://movie.douban.com/subject/36598424/",
-      "summary": "",
-      "source": "豆瓣"
+      "rating": 8.0,
+      "url": "https://movie.douban.com/",
+      "summary": "港乐竞唱音综，新老歌手重新演绎经典粤语金曲，唤起一代人的青春记忆。"
+    },
+    {
+      "title": "种地吧",
+      "type": "综艺",
+      "category": "综艺",
+      "rating": 8.9,
+      "url": "https://movie.douban.com/",
+      "summary": "十位年轻人真实耕耘万亩土地的劳作纪实综艺，汗水与土地治愈内卷心灵。"
+    },
+    {
+      "title": "地球脉动 II",
+      "type": "纪录片",
+      "category": "纪录片",
+      "rating": 9.8,
+      "url": "https://movie.douban.com/",
+      "summary": "BBC神级自然纪录片，4K镜头记录地球极致地貌与生命奇迹，每一帧都是壁纸。"
+    },
+    {
+      "title": "人生一串",
+      "type": "纪录片",
+      "category": "纪录片",
+      "rating": 9.0,
+      "url": "https://movie.douban.com/",
+      "summary": "市井烧烤江湖的美食纪录片，烟火气与人情味交织，深夜慎看容易饿。"
     }
   ]
 }
