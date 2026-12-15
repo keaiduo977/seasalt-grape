@@ -1,16 +1,7 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-14 07:19",
+  "updated": "2026-12-15 07:14",
   "items": [
-    {
-      "title": "泥面人",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.6,
-      "url": "https://movie.douban.com/subject/37154591/",
-      "summary": "",
-      "source": "豆瓣"
-    },
     {
       "title": "以他人之名",
       "type": "电影",
@@ -21,38 +12,47 @@
       "source": "豆瓣"
     },
     {
+      "title": "泥面人",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.6,
+      "url": "https://movie.douban.com/subject/37154591/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "巨兽！",
+      "type": "电影",
+      "category": "电影",
+      "rating": 6.1,
+      "url": "https://movie.douban.com/subject/37287386/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "卡西莫多：巴黎灵魂",
+      "type": "电影",
+      "category": "电影",
+      "rating": 6.3,
+      "url": "https://movie.douban.com/subject/37386598/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "超级倒霉日",
       "type": "电影",
       "category": "电影",
-      "rating": 6.5,
+      "rating": 6.4,
       "url": "https://movie.douban.com/subject/37437634/",
       "summary": "",
       "source": "豆瓣"
     },
     {
-      "title": "咖啡桌",
+      "title": "疯了！我女友是女性主义者",
       "type": "电影",
       "category": "电影",
-      "rating": 6.1,
-      "url": "https://movie.douban.com/subject/37168171/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "鬼影战士",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.5,
-      "url": "https://movie.douban.com/subject/37424603/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "可能的爱",
-      "type": "电影",
-      "category": "电影",
-      "rating": 8.6,
-      "url": "https://movie.douban.com/subject/36847425/",
+      "rating": 6.8,
+      "url": "https://movie.douban.com/subject/37824195/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -66,11 +66,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "疯了！我女友是女性主义者",
+      "title": "可能的爱",
       "type": "电影",
       "category": "电影",
-      "rating": 6.8,
-      "url": "https://movie.douban.com/subject/37824195/",
+      "rating": 8.6,
+      "url": "https://movie.douban.com/subject/36847425/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -93,6 +93,15 @@
       "source": "豆瓣"
     },
     {
+      "title": "戴高乐之战：淬炼时代",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.7,
+      "url": "https://movie.douban.com/subject/35524329/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "蚊子杯：最后一役",
       "type": "电影",
       "category": "电影",
@@ -107,15 +116,6 @@
       "category": "电影",
       "rating": 8.7,
       "url": "https://movie.douban.com/subject/37215318/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "戴高乐之战：淬炼时代",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.7,
-      "url": "https://movie.douban.com/subject/35524329/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -138,6 +138,69 @@
       "source": "豆瓣"
     },
     {
+      "title": "云初令",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/37069655/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "梦响年代",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.9,
+      "url": "https://movie.douban.com/subject/36924132/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "卿本红尘却相宜",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.2,
+      "url": "https://movie.douban.com/subject/39029614/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "第二个信号",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 9.3,
+      "url": "https://movie.douban.com/subject/34607563/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "此刻的生活",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/36449466/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "喜人奇妙夜3",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/38645712/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "疾风劲草",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/37463990/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "两京十五日",
       "type": "电视剧",
       "category": "热播剧",
@@ -147,47 +210,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "我的有罪之人",
+      "title": "现在就出发 第四季",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 8.4,
-      "url": "https://movie.douban.com/subject/37806882/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "满院亲戚全是上古大妖",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 7.9,
-      "url": "https://movie.douban.com/subject/38623432/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "一昭成名",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.4,
-      "url": "https://movie.douban.com/subject/39029178/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "愚者之夜",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 7.4,
-      "url": "https://movie.douban.com/subject/37813694/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "今天是太阳雨",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 7.9,
-      "url": "https://movie.douban.com/subject/36689621/",
+      "rating": 8.0,
+      "url": "https://movie.douban.com/subject/37816990/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -201,11 +228,29 @@
       "source": "豆瓣"
     },
     {
-      "title": "古乐风华录",
+      "title": "信号",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 9.1,
+      "url": "https://movie.douban.com/subject/26310143/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "我的有罪之人",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.4,
+      "url": "https://movie.douban.com/subject/37806882/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "火场追凶",
       "type": "电视剧",
       "category": "热播剧",
       "rating": 0,
-      "url": "https://movie.douban.com/subject/35235327/",
+      "url": "https://movie.douban.com/subject/36779981/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -219,56 +264,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "小城良方",
+      "title": "今天是太阳雨",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 8.1,
-      "url": "https://movie.douban.com/subject/36675942/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "百日谎言",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.0,
-      "url": "https://movie.douban.com/subject/37069670/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "凡人修仙传 年番4",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 7.7,
-      "url": "https://movie.douban.com/subject/37457082/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "青春共体 第一季",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 7.5,
-      "url": "https://movie.douban.com/subject/30145677/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "伟大的长征",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.8,
-      "url": "https://movie.douban.com/subject/36155236/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "现在就出发 第四季",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.0,
-      "url": "https://movie.douban.com/subject/37816990/",
+      "rating": 7.9,
+      "url": "https://movie.douban.com/subject/36689621/",
       "summary": "",
       "source": "豆瓣"
     },
