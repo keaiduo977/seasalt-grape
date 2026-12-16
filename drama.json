@@ -1,6 +1,6 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-15 07:14",
+  "updated": "2026-12-16 04:37",
   "items": [
     {
       "title": "以他人之名",
@@ -21,19 +21,10 @@
       "source": "豆瓣"
     },
     {
-      "title": "巨兽！",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.1,
-      "url": "https://movie.douban.com/subject/37287386/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "卡西莫多：巴黎灵魂",
       "type": "电影",
       "category": "电影",
-      "rating": 6.3,
+      "rating": 6.2,
       "url": "https://movie.douban.com/subject/37386598/",
       "summary": "",
       "source": "豆瓣"
@@ -120,6 +111,15 @@
       "source": "豆瓣"
     },
     {
+      "title": "去你的岛",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.5,
+      "url": "https://movie.douban.com/subject/35275131/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "童话继姐妹",
       "type": "电影",
       "category": "电影",
@@ -129,11 +129,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "去你的岛",
+      "title": "干一票大的",
       "type": "电影",
       "category": "电影",
-      "rating": 7.5,
-      "url": "https://movie.douban.com/subject/35275131/",
+      "rating": 5.7,
+      "url": "https://movie.douban.com/subject/37322519/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -168,7 +168,7 @@
       "title": "第二个信号",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 9.3,
+      "rating": 9.2,
       "url": "https://movie.douban.com/subject/34607563/",
       "summary": "",
       "source": "豆瓣"
@@ -179,6 +179,15 @@
       "category": "热播剧",
       "rating": 0,
       "url": "https://movie.douban.com/subject/36449466/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "两京十五日",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 6.5,
+      "url": "https://movie.douban.com/subject/35235320/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -201,15 +210,6 @@
       "source": "豆瓣"
     },
     {
-      "title": "两京十五日",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 6.5,
-      "url": "https://movie.douban.com/subject/35235320/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "现在就出发 第四季",
       "type": "电视剧",
       "category": "热播剧",
@@ -228,20 +228,20 @@
       "source": "豆瓣"
     },
     {
-      "title": "信号",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 9.1,
-      "url": "https://movie.douban.com/subject/26310143/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "我的有罪之人",
       "type": "电视剧",
       "category": "热播剧",
       "rating": 8.4,
       "url": "https://movie.douban.com/subject/37806882/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "信号",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 9.1,
+      "url": "https://movie.douban.com/subject/26310143/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -255,20 +255,20 @@
       "source": "豆瓣"
     },
     {
-      "title": "不为人知的故事",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 6.7,
-      "url": "https://movie.douban.com/subject/27296651/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "今天是太阳雨",
       "type": "电视剧",
       "category": "热播剧",
       "rating": 7.9,
       "url": "https://movie.douban.com/subject/36689621/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "小城良方",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.1,
+      "url": "https://movie.douban.com/subject/36675942/",
       "summary": "",
       "source": "豆瓣"
     },
