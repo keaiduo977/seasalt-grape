@@ -1,16 +1,7 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-16 19:45",
+  "updated": "2026-12-17 07:57",
   "items": [
-    {
-      "title": "复仇者联盟5",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.3,
-      "url": "https://movie.douban.com/subject/36011202/",
-      "summary": "",
-      "source": "豆瓣"
-    },
     {
       "title": "以他人之名",
       "type": "电影",
@@ -138,6 +129,15 @@
       "source": "豆瓣"
     },
     {
+      "title": "童话继姐妹",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.7,
+      "url": "https://movie.douban.com/subject/37383586/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "云初令",
       "type": "电视剧",
       "category": "热播剧",
@@ -231,7 +231,7 @@
       "title": "后会友期",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 8.7,
+      "rating": 8.5,
       "url": "https://movie.douban.com/subject/37100984/",
       "summary": "",
       "source": "豆瓣"
