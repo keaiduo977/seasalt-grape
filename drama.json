@@ -1,12 +1,12 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-18 07:37",
+  "updated": "2026-12-18 16:01",
   "items": [
     {
       "title": "以他人之名",
       "type": "电影",
       "category": "电影",
-      "rating": 8.4,
+      "rating": 8.5,
       "url": "https://movie.douban.com/subject/37854570/",
       "summary": "",
       "source": "豆瓣"
@@ -123,7 +123,7 @@
       "title": "干一票大的",
       "type": "电影",
       "category": "电影",
-      "rating": 5.7,
+      "rating": 5.8,
       "url": "https://movie.douban.com/subject/37322519/",
       "summary": "",
       "source": "豆瓣"
@@ -186,7 +186,7 @@
       "title": "此刻的生活",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 0,
+      "rating": 5.9,
       "url": "https://movie.douban.com/subject/36449466/",
       "summary": "",
       "source": "豆瓣"
@@ -213,7 +213,7 @@
       "title": "疾风劲草",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 0,
+      "rating": 6.6,
       "url": "https://movie.douban.com/subject/37463990/",
       "summary": "",
       "source": "豆瓣"
