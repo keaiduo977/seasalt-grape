@@ -1,6 +1,6 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-30 08:53",
+  "updated": "2026-12-30 23:10",
   "items": [
     {
       "title": "以他人之名",
@@ -21,6 +21,15 @@
       "source": "豆瓣"
     },
     {
+      "title": "戴高乐之战：我写下你的名字",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.7,
+      "url": "https://movie.douban.com/subject/36801835/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "狂人日记",
       "type": "电影",
       "category": "电影",
@@ -33,17 +42,8 @@
       "title": "墨",
       "type": "电影",
       "category": "电影",
-      "rating": 7.5,
+      "rating": 7.4,
       "url": "https://movie.douban.com/subject/37487792/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "人生来点甜",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.0,
-      "url": "https://movie.douban.com/subject/37816724/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -66,20 +66,20 @@
       "source": "豆瓣"
     },
     {
-      "title": "峡湾",
-      "type": "电影",
-      "category": "电影",
-      "rating": 8.0,
-      "url": "https://movie.douban.com/subject/37168181/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "夜店小子",
       "type": "电影",
       "category": "电影",
       "rating": 7.7,
       "url": "https://movie.douban.com/subject/37496381/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "峡湾",
+      "type": "电影",
+      "category": "电影",
+      "rating": 8.0,
+      "url": "https://movie.douban.com/subject/37168181/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -93,15 +93,6 @@
       "source": "豆瓣"
     },
     {
-      "title": "故土",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.6,
-      "url": "https://movie.douban.com/subject/37487816/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "黑球",
       "type": "电影",
       "category": "电影",
@@ -111,11 +102,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "纸老虎",
+      "title": "故土",
       "type": "电影",
       "category": "电影",
-      "rating": 6.7,
-      "url": "https://movie.douban.com/subject/37100986/",
+      "rating": 7.6,
+      "url": "https://movie.douban.com/subject/37487816/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -125,6 +116,15 @@
       "category": "电影",
       "rating": 7.7,
       "url": "https://movie.douban.com/subject/38208000/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "纸老虎",
+      "type": "电影",
+      "category": "电影",
+      "rating": 6.7,
+      "url": "https://movie.douban.com/subject/37100986/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -156,11 +156,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "一支叫西班牙的球队：世界冠军",
+      "title": "第二个信号",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 8.7,
-      "url": "https://movie.douban.com/subject/39110075/",
+      "rating": 8.8,
+      "url": "https://movie.douban.com/subject/34607563/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -174,15 +174,6 @@
       "source": "豆瓣"
     },
     {
-      "title": "第二个信号",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.9,
-      "url": "https://movie.douban.com/subject/34607563/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "明日乐园",
       "type": "电视剧",
       "category": "热播剧",
@@ -192,20 +183,20 @@
       "source": "豆瓣"
     },
     {
-      "title": "向野的我们",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 0,
-      "url": "https://movie.douban.com/subject/38461037/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "紫色大丽花",
       "type": "电视剧",
       "category": "热播剧",
       "rating": 0,
       "url": "https://movie.douban.com/subject/37347613/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "向野的我们",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/38461037/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -237,15 +228,6 @@
       "source": "豆瓣"
     },
     {
-      "title": "后会友期",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.1,
-      "url": "https://movie.douban.com/subject/37100984/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "信号",
       "type": "电视剧",
       "category": "热播剧",
@@ -255,11 +237,29 @@
       "source": "豆瓣"
     },
     {
+      "title": "后会友期",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.1,
+      "url": "https://movie.douban.com/subject/37100984/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "云初令",
       "type": "电视剧",
       "category": "热播剧",
       "rating": 6.3,
       "url": "https://movie.douban.com/subject/37069655/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "士兵荣耀",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/36844962/",
       "summary": "",
       "source": "豆瓣"
     },
