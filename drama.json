@@ -1,6 +1,6 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-31 17:39",
+  "updated": "2026-12-31 23:01",
   "items": [
     {
       "title": "以他人之名",
@@ -21,29 +21,29 @@
       "source": "豆瓣"
     },
     {
+      "title": "林冲：风雪山神庙",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.5,
+      "url": "https://movie.douban.com/subject/37215145/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "沙丘3",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.4,
+      "url": "https://movie.douban.com/subject/36787273/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "戴高乐之战：我写下你的名字",
       "type": "电影",
       "category": "电影",
       "rating": 7.7,
       "url": "https://movie.douban.com/subject/36801835/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "狂人日记",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.1,
-      "url": "https://movie.douban.com/subject/39111651/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "墨",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.5,
-      "url": "https://movie.douban.com/subject/37487792/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -84,15 +84,6 @@
       "source": "豆瓣"
     },
     {
-      "title": "泥面人",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.5,
-      "url": "https://movie.douban.com/subject/37154591/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "黑球",
       "type": "电影",
       "category": "电影",
@@ -111,6 +102,15 @@
       "source": "豆瓣"
     },
     {
+      "title": "泥面人",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.5,
+      "url": "https://movie.douban.com/subject/37154591/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "无处安放我的双眼",
       "type": "电影",
       "category": "电影",
@@ -120,20 +120,20 @@
       "source": "豆瓣"
     },
     {
-      "title": "纸老虎",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.7,
-      "url": "https://movie.douban.com/subject/37100986/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "戴高乐之战：淬炼时代",
       "type": "电影",
       "category": "电影",
       "rating": 7.7,
       "url": "https://movie.douban.com/subject/35524329/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "纸老虎",
+      "type": "电影",
+      "category": "电影",
+      "rating": 6.7,
+      "url": "https://movie.douban.com/subject/37100986/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -219,6 +219,15 @@
       "source": "豆瓣"
     },
     {
+      "title": "信号",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 9.1,
+      "url": "https://movie.douban.com/subject/26310143/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "喜人奇妙夜3",
       "type": "电视剧",
       "category": "热播剧",
@@ -228,11 +237,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "信号",
+      "title": "士兵荣耀",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 9.1,
-      "url": "https://movie.douban.com/subject/26310143/",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/36844962/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -246,20 +255,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "云初令",
+      "title": "库比蒂诺 第一季",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 6.3,
-      "url": "https://movie.douban.com/subject/37069655/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "士兵荣耀",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 0,
-      "url": "https://movie.douban.com/subject/36844962/",
+      "rating": 8.6,
+      "url": "https://movie.douban.com/subject/37017952/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -312,7 +312,7 @@
       "title": "再见爱人 第四季",
       "type": "综艺",
       "category": "综艺",
-      "rating": 6.4,
+      "rating": 6.5,
       "url": "https://movie.douban.com/subject/36642447/",
       "summary": "",
       "source": "豆瓣"
