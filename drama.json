@@ -1,6 +1,6 @@
 {
   "source": "豆瓣",
-  "updated": "2027-01-01 17:53",
+  "updated": "2027-01-01 23:06",
   "items": [
     {
       "title": "以他人之名",
@@ -15,8 +15,35 @@
       "title": "克里夫·布斯的惊险再冒险",
       "type": "电影",
       "category": "电影",
-      "rating": 7.9,
+      "rating": 8.0,
       "url": "https://movie.douban.com/subject/37296243/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "平行与垂直",
+      "type": "电影",
+      "category": "电影",
+      "rating": 6.8,
+      "url": "https://movie.douban.com/subject/37316468/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "万物生灵：2026圣诞特别集",
+      "type": "电影",
+      "category": "电影",
+      "rating": 9.0,
+      "url": "https://movie.douban.com/subject/37433949/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "狼人魔咒",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.0,
+      "url": "https://movie.douban.com/subject/37212353/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -44,6 +71,15 @@
       "category": "电影",
       "rating": 7.7,
       "url": "https://movie.douban.com/subject/37496381/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "暴雪",
+      "type": "电影",
+      "category": "电影",
+      "rating": 6.3,
+      "url": "https://movie.douban.com/subject/36733269/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -93,47 +129,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "戴高乐之战：淬炼时代",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.7,
-      "url": "https://movie.douban.com/subject/35524329/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "纸老虎",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.7,
-      "url": "https://movie.douban.com/subject/37100986/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "突如其来",
       "type": "电影",
       "category": "电影",
       "rating": 7.7,
       "url": "https://movie.douban.com/subject/37342630/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "冷藏",
-      "type": "电影",
-      "category": "电影",
-      "rating": 6.5,
-      "url": "https://movie.douban.com/subject/37425898/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "鬼影战士",
-      "type": "电影",
-      "category": "电影",
-      "rating": 5.7,
-      "url": "https://movie.douban.com/subject/37424603/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -156,20 +156,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "第二个信号",
+      "title": "我们生活在南京",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 8.8,
-      "url": "https://movie.douban.com/subject/34607563/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "梦响年代",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 9.0,
-      "url": "https://movie.douban.com/subject/36924132/",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/36403370/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -183,11 +174,38 @@
       "source": "豆瓣"
     },
     {
+      "title": "梦响年代",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 9.0,
+      "url": "https://movie.douban.com/subject/36924132/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "第二个信号",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 8.8,
+      "url": "https://movie.douban.com/subject/34607563/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
       "title": "紫色大丽花",
       "type": "电视剧",
       "category": "热播剧",
       "rating": 0,
       "url": "https://movie.douban.com/subject/37347613/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "心诉",
+      "type": "电视剧",
+      "category": "热播剧",
+      "rating": 0,
+      "url": "https://movie.douban.com/subject/36883926/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -210,11 +228,11 @@
       "source": "豆瓣"
     },
     {
-      "title": "心诉",
+      "title": "喜人奇妙夜3",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 0,
-      "url": "https://movie.douban.com/subject/36883926/",
+      "rating": 6.9,
+      "url": "https://movie.douban.com/subject/38645712/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -224,15 +242,6 @@
       "category": "热播剧",
       "rating": 9.1,
       "url": "https://movie.douban.com/subject/26310143/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "喜人奇妙夜3",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 6.9,
-      "url": "https://movie.douban.com/subject/38645712/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -260,15 +269,6 @@
       "category": "热播剧",
       "rating": 8.6,
       "url": "https://movie.douban.com/subject/37017952/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "现在就出发 第四季",
-      "type": "电视剧",
-      "category": "热播剧",
-      "rating": 8.0,
-      "url": "https://movie.douban.com/subject/37816990/",
       "summary": "",
       "source": "豆瓣"
     },
