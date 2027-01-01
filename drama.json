@@ -1,6 +1,6 @@
 {
   "source": "豆瓣",
-  "updated": "2026-12-31 23:01",
+  "updated": "2027-01-01 09:08",
   "items": [
     {
       "title": "以他人之名",
@@ -17,33 +17,6 @@
       "category": "电影",
       "rating": 7.9,
       "url": "https://movie.douban.com/subject/37296243/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "林冲：风雪山神庙",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.5,
-      "url": "https://movie.douban.com/subject/37215145/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "沙丘3",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.4,
-      "url": "https://movie.douban.com/subject/36787273/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
-      "title": "戴高乐之战：我写下你的名字",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.7,
-      "url": "https://movie.douban.com/subject/36801835/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -134,6 +107,33 @@
       "category": "电影",
       "rating": 6.7,
       "url": "https://movie.douban.com/subject/37100986/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "突如其来",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.7,
+      "url": "https://movie.douban.com/subject/37342630/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "冷藏",
+      "type": "电影",
+      "category": "电影",
+      "rating": 6.5,
+      "url": "https://movie.douban.com/subject/37425898/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "鬼影战士",
+      "type": "电影",
+      "category": "电影",
+      "rating": 5.7,
+      "url": "https://movie.douban.com/subject/37424603/",
       "summary": "",
       "source": "豆瓣"
     },
