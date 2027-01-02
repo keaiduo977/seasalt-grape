@@ -1,6 +1,6 @@
 {
   "source": "豆瓣",
-  "updated": "2027-01-01 23:06",
+  "updated": "2027-01-02 08:43",
   "items": [
     {
       "title": "以他人之名",
@@ -39,19 +39,10 @@
       "source": "豆瓣"
     },
     {
-      "title": "狼人魔咒",
-      "type": "电影",
-      "category": "电影",
-      "rating": 7.0,
-      "url": "https://movie.douban.com/subject/37212353/",
-      "summary": "",
-      "source": "豆瓣"
-    },
-    {
       "title": "罗摩衍那：传奇崛起",
       "type": "电影",
       "category": "电影",
-      "rating": 8.2,
+      "rating": 8.1,
       "url": "https://movie.douban.com/subject/36899714/",
       "summary": "",
       "source": "豆瓣"
@@ -134,6 +125,15 @@
       "category": "电影",
       "rating": 7.7,
       "url": "https://movie.douban.com/subject/37342630/",
+      "summary": "",
+      "source": "豆瓣"
+    },
+    {
+      "title": "戴高乐之战：淬炼时代",
+      "type": "电影",
+      "category": "电影",
+      "rating": 7.7,
+      "url": "https://movie.douban.com/subject/35524329/",
       "summary": "",
       "source": "豆瓣"
     },
@@ -267,7 +267,7 @@
       "title": "库比蒂诺 第一季",
       "type": "电视剧",
       "category": "热播剧",
-      "rating": 8.6,
+      "rating": 8.7,
       "url": "https://movie.douban.com/subject/37017952/",
       "summary": "",
       "source": "豆瓣"
@@ -312,7 +312,7 @@
       "title": "再见爱人 第四季",
       "type": "综艺",
       "category": "综艺",
-      "rating": 6.5,
+      "rating": 6.4,
       "url": "https://movie.douban.com/subject/36642447/",
       "summary": "",
       "source": "豆瓣"
